@@ -5,5 +5,6 @@ just use this simple command to instantly do the job.
 
 
 `curl -fSs https://github.com/rudranil5/SetPermanentAlias/setalias.sh | sh`
+curl -fSs https://raw.githubusercontent.com/rudranil5/SetPermanentAlias/main/setalias.sh | sh 
 
 in moderation...
