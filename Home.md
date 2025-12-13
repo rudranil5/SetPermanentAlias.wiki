@@ -13,9 +13,9 @@ To use it  either copy and save in your Linux system then execute it and do as d
 just use this simple command to instantly do the job.
 
 
-`curl -fSs https://github.com/rudranil5/SetPermanentAlias/setalias.sh | sh`
+`curl -fSs https://github.com/rudranil5/SetPermanentAlias/setalias.sh | zsh`  #notworking
  <br>
- `curl -fSs -O https://raw.githubusercontent.com/rudranil5/SetPermanentAlias/main/setalias.sh && sh setalias.sh ` <br>
+ `curl -fSs -O https://raw.githubusercontent.com/rudranil5/SetPermanentAlias/main/setalias.sh && zsh setalias.sh ` <br>
   <hr>
 
 in moderation...
