@@ -16,7 +16,7 @@ just use this simple command to instantly do the job.
 
 `curl -fSs https://github.com/rudranil5/SetPermanentAlias/setalias.sh | zsh`  #notworking Try below command
  <br><hr> Copy the below command and run in your shell<br>
- `curl -fSs -O https://raw.githubusercontent.com/rudranil5/SetPermanentAlias/main/setalias.sh && zsh setalias.sh ` <br>
+ `curl -fSs -O https://raw.githubusercontent.com/rudranil5/SetPermanentAlias/main/setalias.sh && zsh -i setalias.sh ` <br>
   <hr>
 
 <br>
